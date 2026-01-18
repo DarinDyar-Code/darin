@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>StreetCred | Hyper-Local Marketing Ecosystem</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;700;900&display=swap" rel="stylesheet">
+    <style>
+        body { font-family: 'Inter', sans-serif; background-color: #000; color: #fff; }
+        .bounty-card:hover { transform: translateY(-5px); transition: all 0.3s ease; }
+        .grid-pattern {
+            background-image: radial-gradient(#333 1px, transparent 1px);
+            background-size: 40px 40px;
+        }
+    </style>
+</head>
+<body class="selection:bg-white selection:text-black">
+
+    <nav class="flex justify-between items-center p-6 border-b border-white/10 backdrop-blur-md sticky top-0 z-50 bg-black/80">
+        <div class="text-2xl font-black tracking-tighter italic">STREETCRED</div>
+        <div class="hidden md:flex space-x-8 text-sm font-bold uppercase tracking-widest">
+            <a href="#how" class="hover:text-gray-400">How it Works</a>
+            <a href="#mission" class="hover:text-gray-400">Mission</a>
+        </div>
+        <button class="bg-white text-black px-6 py-2 text-sm font-bold uppercase hover:bg-gray-200 transition">Join the Beta</button>
+    </nav>
+
+    <header class="relative h-[80vh] flex flex-col justify-center items-center text-center px-4 grid-pattern">
+        <div class="absolute inset-0 bg-gradient-to-b from-transparent to-black"></div>
+        <div class="relative z-10">
+            <h1 class="text-6xl md:text-8xl font-black mb-6 tracking-tighter leading-none">
+                MARKETING IS <br><span class="text-outline italic">STREET LEVEL.</span>
+            </h1>
+            <p class="text-lg md:text-xl text-gray-400 max-w-2xl mx-auto mb-10 font-medium">
+                Replacing low-engagement ads with real-world social proof. Connect with your neighbors, claim bounties, and grow your community.
+            </p>
+            <div class="flex flex-col md:flex-row gap-4 justify-center">
+                <button class="bg-white text-black px-10 py-4 text-lg font-black uppercase hover:scale-105 transition">Post a Bounty</button>
+                <button class="border-2 border-white text-white px-10 py-4 text-lg font-black uppercase hover:bg-white hover:text-black transition">Find Bounties</button>
+            </div>
+        </div>
+    </header>
+
+    <section id="how" class="py-24 px-6 border-y border-white/10">
+        <div class="max-w-7xl mx-auto">
+            <h2 class="text-4xl font-black uppercase mb-16 tracking-tight">The "Bounty" System</h2>
+            
+            <div class="grid md:grid-cols-2 gap-12">
+                <div class="border-l-4 border-white p-8 bg-white/5 bounty-card">
+                    <span class="text-xs font-bold uppercase tracking-[0.3em] text-gray-500">For Businesses</span>
+                    <h3 class="text-3xl font-bold mt-4 mb-6 italic text-white">Drive Foot Traffic.</h3>
+                    <ul class="space-y-4 text-gray-300">
+                        <li><span class="text-white font-bold">1. Post a Reward:</span> Free meals, product credits, or VIP access.</li>
+                        <li><span class="text-white font-bold">2. Creators Visit:</span> Nano-influencers (1k-10k) create authentic content.</li>
+                        <li><span class="text-white font-bold">3. 100% ROI:</span> Rewards are only unlocked after content verification.</li>
+                    </ul>
+                </div>
+
+                <div class="border-l-4 border-white p-8 bg-white/5 bounty-card">
+                    <span class="text-xs font-bold uppercase tracking-[0.3em] text-gray-500">For Creators</span>
+                    <h3 class="text-3xl font-bold mt-4 mb-6 italic text-white">Monetize Your Voice.</h3>
+                    <ul class="space-y-4 text-gray-300">
+                        <li><span class="text-white font-bold">1. Explore the Map:</span> Find active bounties within 10 blocks of you.</li>
+                        <li><span class="text-white font-bold">2. Share Honestly:</span> Post your genuine experience to your local followers.</li>
+                        <li><span class="text-white font-bold">3. Earn Cash:</span> Unlock payments and exclusive community perks.</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="mission" class="py-32 px-6 text-center bg-white text-black">
+        <div class="max-w-4xl mx-auto">
+            <h2 class="text-xs font-bold uppercase tracking-[0.5em] mb-8">The Mission</h2>
+            <p class="text-3xl md:text-5xl font-black leading-tight tracking-tight">
+                "We focus on the <span class="underline decoration-4">ten blocks</span> surrounding a business. Authenticity over algorithms. Community over clicks."
+            </p>
+        </div>
+    </section>
+
+    <footer class="py-12 border-t border-white/10 text-center px-6">
+        <div class="text-4xl font-black italic mb-8">STREETCRED</div>
+        <p class="text-gray-500 text-sm tracking-widest uppercase">© 2026 StreetCred Ecosystem. All rights reserved.</p>
+    </footer>
+
+</body>
+</html>
